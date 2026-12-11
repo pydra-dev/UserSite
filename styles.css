@@ -1,0 +1,32 @@
+// NAVIGATION RAHHHH
+
+.navbar {
+  display: fixed;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-menu button {
+  background: #fff000;
+}
+
+.nav-menu li {
+  background: #fff000
+}
