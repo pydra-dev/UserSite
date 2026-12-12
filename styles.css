@@ -7,12 +7,16 @@
     --bg-white: #ffffff;
     --bg-light: #f8f9fa;
     --shadow: rgba(0, 0, 0, 0.1);
+
+    /*  Font Variables  */
+    --font-sans: "Figtree", "Poppins", san-serif;
+    --font-display: "Poppins", sans-serif;
 }
 
 /* NAVIGATION RAHHHH */
 body {
     background: linear-gradient(135deg, #e0f7ff 0%, #b3e5fc 50%, #81d4fa 100%);
-    color: var(--text-dark) 
+    color: var(--text-dark);
 }
 
 .navbar {
@@ -21,6 +25,7 @@ body {
   top: 0;
   left: 0;
   border-bottom: 1px double var(--primary-blue);
+  background-color: var(--bg-white);
 }
 
 .nav-container {
@@ -29,6 +34,7 @@ body {
   align-items: center;
   margin: 0 auto;
   padding: 15px 20px;
+  max-width: 1200px;
 }
 
 .nav-menu {
@@ -50,8 +56,32 @@ body {
 
 /* Superman */
 .hero {
-  text-align: center; 
+  text-align: center;
+  color: var(--primary-blue);
 }
+
+.hero-title {
+  font-family: var(--font-sans);
+  font-size: clamp(60px, 12vw, 140px);
+  font-weight: 800;
+}
+
+.hero-subtitle {
+  font-size: clamp(16px, 2.5vw, 22px);
+  margin-bottom: 40px;
+  font-weight: 800;
+  margin-left: auto;
+  margin-right: auto;
+  letter-spacing: 0.5px;
+}
+
+
+/* About stuff IG? */
+#about {
+  text-align: center;
+}
+
+
 
 /* Yes we have a foot */
 footer {
@@ -59,4 +89,15 @@ footer {
   grid-template-columns: 1fr 1fr;
   padding: 20px 40px;
   border-top: 2.5px solid var(--primary-blue);
+}
+
+/* Specific CSS */ 
+a {
+  text-decoration: none;
+  color: var(--primary-blue);
+  font-weight: 700;
+}
+
+a:visited {
+  color: #5c6bc0;
 }
