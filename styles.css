@@ -1,19 +1,34 @@
-// NAVIGATION RAHHHH
+/* Color variables from last site */
+:root {
+    --primary-blue: #2596BE;
+    --light-blue: #41B7E0;
+    --text-dark: #2c3e50;
+    --text-light: #ffffff;
+    --bg-white: #ffffff;
+    --bg-light: #f8f9fa;
+    --shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* NAVIGATION RAHHHH */
+body {
+    background: linear-gradient(135deg, #e0f7ff 0%, #b3e5fc 50%, #81d4fa 100%);
+    color: var(--text-dark) 
+}
 
 .navbar {
-  display: fixed;
-  position: fixed;
+  background-color: transparent;
   width: 100%;
   top: 0;
   left: 0;
+  border-bottom: 1px double var(--primary-blue);
 }
 
 .nav-container {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  max-width: 1200px;
   margin: 0 auto;
+  padding: 15px 20px;
 }
 
 .nav-menu {
@@ -27,6 +42,21 @@
   background: #fff000;
 }
 
-.nav-menu li {
-  background: #fff000
+.nav-menu a {
+  text-decoration: none;
+  color: var(--text-dark);
+   
+}
+
+/* Superman */
+.hero {
+  text-align: center; 
+}
+
+/* Yes we have a foot */
+footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 20px 40px;
+  border-top: 2.5px solid var(--primary-blue);
 }
