@@ -92,7 +92,9 @@ body {
   align-items: center;
   text-align: center;
   min-height: 25vh;
+  margin: 0 auto;
   margin-bottom: 80px;
+  max-width: 800px;
 }
 
 .waitlist-content h3 {
@@ -106,6 +108,134 @@ body {
     font-size: 18px;
     margin-bottom: 30px;
     color: var(--text-dark);
+}
+
+.waitlist-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.waitlist-form input {
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    color: var(--text-dark);
+    text-align: center;
+    padding: 15px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgb(224, 224, 224);
+    border-image: none;
+    border-radius: 10px;
+    transition: 0.3s;
+    background: var(--bg-white);
+}
+
+.submit-button {
+    padding: 12px 30px;
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 16px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: fit-content;
+    align-self: center;
+}
+
+/* FAQ */
+.faq-section {
+  align-items: center;
+  text-align: center;
+  min-height: 25vh;
+  margin-bottom: 80px;
+}
+
+.faq-question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-dark);
+    padding: 20px 25px;
+    background: transparent;
+    border-width: medium;
+    border-style: none;
+    border-color: currentcolor;
+    border-image: none;
+}
+
+.faq-container {
+  max-width: 750px;
+  margin: 0 auto 80px;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-item {
+  background: var(--bg-white);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 24px;
+  background: transparent;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-question:focus {
+  outline: none;
+}
+
+.faq-answer {
+  display: none; /* Hidden by default until clicked */
+  padding: 0 24px 20px;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-dark);
+  text-align: left;
+}
+
+.faq-item.open .faq-answer {
+  display: block;
+}
+
+.faq-answer img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+/* Contact ig? Don't think we need this we have a footer */
+.contact-section {
+  align-items: center;
+  text-align: center;
+  min-height: 25vh;
+}
 
 /* Yes we have a foot */
 footer {
