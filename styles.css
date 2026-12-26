@@ -638,6 +638,157 @@ html[data-theme="dark"] .waitlist-form input:focus {
     box-shadow: 0 0 0 3px rgba(37, 150, 190, 0.1);
 }
 
+/* Donate Section */
+.donate-section {
+    padding: 80px 20px;
+    background: transparent;
+}
+
+.donate-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.donate-intro {
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--text-dark);
+    margin-bottom: 35px;
+}
+
+.donate-card {
+    background: var(--bg-white);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 4px 20px var(--shadow);
+    text-align: left;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+html[data-theme="dark"] .donate-card {
+    background: var(--grey-700);
+    border: 1px solid var(--grey-600);
+}
+
+.donate-steps {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 35px;
+}
+
+.donate-steps li {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.step-number {
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-blue), var(--light-blue));
+    color: var(--text-light);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+}
+
+.step-text h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+}
+
+.step-text p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #555;
+}
+
+html[data-theme="dark"] .step-text p {
+    color: var(--text-secondary);
+}
+
+.donate-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.donate-actions .cta-button {
+    text-align: center;
+}
+
+html[data-theme="dark"] .donate-actions .cta-button {
+    background: linear-gradient(135deg, #2596BE, #2eb0df);
+}
+
+.donate-secondary-link {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.donate-secondary-link:hover {
+    color: var(--light-blue);
+}
+
+html[data-theme="dark"] .donate-secondary-link {
+    color: var(--light-blue);
+}
+
+html[data-theme="dark"] .donate-secondary-link:hover {
+    color: var(--text-light);
+}
+
+.donate-note {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555;
+    text-align: center;
+    padding-top: 22px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+html[data-theme="dark"] .donate-note {
+    color: var(--text-secondary);
+    border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+.donate-note a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.donate-note a:hover {
+    color: var(--light-blue);
+}
+
+html[data-theme="dark"] .donate-note a {
+    color: var(--light-blue);
+}
+
+html[data-theme="dark"] .donate-note a:hover {
+    color: var(--text-light);
+}
+
 /* Contact Section */
 .contact-section {
     padding: 80px 20px;
@@ -962,6 +1113,33 @@ html[data-theme="dark"] .footer a:hover {
     
     .waitlist-content h3 {
         font-size: 20px;
+    }
+
+    .donate-card {
+        padding: 25px 20px;
+    }
+
+    .donate-steps li {
+        gap: 14px;
+    }
+
+    .step-number {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+
+    .step-text h3 {
+        font-size: 16px;
+    }
+
+    .step-text p {
+        font-size: 14px;
+    }
+
+    .donate-actions .cta-button {
+        font-size: 16px;
+        padding: 13px 32px;
     }
     
     .faq-question {
