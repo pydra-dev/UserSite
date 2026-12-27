@@ -11,18 +11,16 @@
     <meta name="description" content="Pydra | Hosting for all.">
     <meta name="keywords" content="pydra, the pydra project, free vps, server hosting, free server, server, server for students, free for dev, pydra, microservers, raspberry pi servers, student computing, nonprofit tech, pydra project, pydra.dev">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
     <script src="https://cdn.counter.dev/script.js" data-id="3a53e261-dd9c-4c39-9e87-9d97f844ae7c" data-utcoffset="-8"></script>
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="logo">
-                <a href="#home" class="nav-logo">
-            <img src="./img/logo.png" alt="pydra logo">
-        </a>
-            </div>
+            <a href="#home" class="nav-logo">
+                <img src="img/logo-single.png" alt="Pydra home" width="900" height="450">
+            </a>
             <ul class="nav-menu">
                 <li><a href="#about">About</a></li>
                 <li><a href="#donate">Donate</a></li>
@@ -30,22 +28,24 @@
                 <li><a href="#contact">Contact</a></li>
                 <li>
                     <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
-                        <span class="sun-icon"><img src="img/sun.png" width="30px"></span>
-                        <span class="moon-icon"><img src="img/moon.svg" width="30px"></span>
+                        <span class="sun-icon"><img src="img/sun.png" alt="" width="30"></span>
+                        <span class="moon-icon"><img src="img/moon.svg" alt="" width="30"></span>
                     </button>
                 </li>
             </ul>
         </div>
     </nav>
 
+    <main>
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content">
-        <h1 class="hero-title">
-            Hi, we're<br>
-            <img class="brand-name" src="./img/logo-single.png" width="400rem">
-        </h1>
+            <h1 class="hero-title">
+                Hi, we're
+                <img class="brand-name" src="img/logo-single.png" alt="Pydra" width="900" height="450">
+            </h1>
             <p class="hero-subtitle">providing microservers since 2025!</p>
+            <a href="#waitlist" class="cta-button">Join the waitlist <span aria-hidden="true">→</span></a>
         </div>
     </section>
 
@@ -53,6 +53,15 @@
     <section id="about" class="about-section-alt">
         <div class="container">
             <h2 class="section-title">Who are we?</h2>
+            <div class="team" role="group" aria-label="Pydra website contributors">
+                <ul class="profiles">
+                    <li><img src="img/team/ajtabjs.webp" alt="" width="96" height="96">@ajtabjs</li>
+                    <li><img src="img/team/gabrielmaroni.webp" alt="" width="96" height="96">@gabrielmaroni</li>
+                    <li><img src="img/team/ki-krpto.webp" alt="" width="96" height="96">@ki-krpto</li>
+                    <li><img src="img/team/MinoDab492.webp" alt="" width="96" height="96">@MinoDab492</li>
+                </ul>
+                <input class="pause-profiles" type="checkbox" aria-label="Pause profile carousel" title="Pause profile carousel">
+            </div>
             <div class="about-content">
                 <p>We're a nonprofit providing students with a cost effective equivalent of a virtual private server, aka a microserver :D</p>
             </div>
@@ -67,8 +76,8 @@
                 <h3>We currently have 3 available at the moment,</h3>
                 <p class="waitlist-text">join the waitlist to reserve your spot!</p>
                 <form action="https://send.pageclip.co/iF5Y6G8f7T8RZSDI9yEUojfk7kbQLH4m/WaitList" class="waitlist-form" method="post">
-                    <input type="text" name="name" placeholder="Name" required />
-                    <input type="email" name="email" placeholder="john@doe.com" required/>
+                    <input type="text" name="name" autocomplete="name" aria-label="Name" placeholder="Name" required>
+                    <input type="email" name="email" autocomplete="email" aria-label="Email address" placeholder="john@doe.com" required>
                     <button type="submit" class="submit-button">
                         <span>Sign up!</span>
                     </button>
@@ -89,21 +98,18 @@
                 <div class="donate-card">
                     <ol class="donate-steps">
                         <li>
-                            <span class="step-number">1</span>
                             <div class="step-text">
                                 <h3>Open our HCB donation page</h3>
                                 <p>Click the button below to head to our secure HCB donation page.</p>
                             </div>
                         </li>
                         <li>
-                            <span class="step-number">2</span>
                             <div class="step-text">
                                 <h3>Choose one-time or monthly</h3>
                                 <p>Pick a one-time gift or recurring monthly support, choose your amount, and enter your details.</p>
                             </div>
                         </li>
                         <li>
-                            <span class="step-number">3</span>
                             <div class="step-text">
                                 <h3>Get your tax-deductible receipt</h3>
                                 <p>Complete your donation and HCB will email you a receipt for your tax records.</p>
@@ -140,8 +146,9 @@
                         <span class="faq-icon">▼</span>
                     </button>
                     <div class="faq-answer">
-      <p>The hardware we use for microservers are mainly Raspberry Pi's, so they can be used as any other thing you want them to! Just SSH and you're good to go!</p>
-           </div>
+                        <p>The hardware we use for microservers are mainly Raspberry Pi's, so they can be used as any other thing you want them to! Just SSH and you're good to go!</p>
+                        <img src="img/pi.png" alt="Raspberry Pi" width="300" height="206" loading="lazy">
+                    </div>
                 </div>
 
                 <div class="faq-item">
@@ -171,7 +178,7 @@
                     </button>
                     <div class="faq-answer">
                         <p>Say hi to Bernard!</p>
-                        <img src="./img/bernard.jpg" width="300rem">
+                        <img src="./img/bernard.jpg" alt="Bernard, our microserver" width="300" height="400" loading="lazy">
                     </div>
                 </div>
                  <div class="faq-item">
@@ -192,12 +199,13 @@
     <section id="contact" class="contact-section">
         <div class="container">
             <h2 class="section-title">Have any questions or concerns?</h2>
-            <div class="contact-content" style="text-align: center;">
+            <div class="contact-content">
                 <p>Feel free to reach out to us at <a href="mailto:support@pydra.dev">support@pydra.dev</a>, or contact us in #pydra on the Hack Club Slack!</p>
                <br> <p>If you came from our <a rel="me" href="https://defcon.social/@pydra">Mastodon</a>, feel free to make a post and say hi :D</p>
             </div>
         </div>
     </section>
+    </main>
     <!-- Footer -->
 <footer class="footer">
     <div class="footer-content">
