@@ -28,6 +28,12 @@ for (const item of Array.from(profiles.children)) {
     profiles.append(copy);
 }
 
+const playback = document.querySelector('.pause-profiles');
+playback.addEventListener('click', () => {
+    const paused = profiles.classList.toggle('paused');
+    playback.textContent = paused ? 'Resume' : 'Pause';
+});
+
 document.querySelectorAll('.faq-question').forEach(button => {
     button.querySelector('.faq-icon').setAttribute('aria-hidden', 'true');
     button.setAttribute('aria-expanded', 'false');
