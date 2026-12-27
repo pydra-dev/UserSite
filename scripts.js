@@ -20,29 +20,22 @@ window.addEventListener('scroll', function() {
             lastscroll = currentScroll;
         });
 
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
+// Repeat the four profiles visually, keeping a single accessible list.
+const profiles = document.querySelector('.profiles');
+for (const item of Array.from(profiles.children)) {
+    const copy = item.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    profiles.append(copy);
+}
 
-        // FAQ Accordion functionality - Allow multiple open
-        document.querySelectorAll('.faq-question').forEach(button => {
-            button.addEventListener('click', () => {
-                const faqItem = button.parentElement;
-                
-                // Toggle the clicked item
-                faqItem.classList.toggle('active');
-            });
-        });
+document.querySelectorAll('.faq-question').forEach(button => {
+    button.querySelector('.faq-icon').setAttribute('aria-hidden', 'true');
+    button.setAttribute('aria-expanded', 'false');
+    button.addEventListener('click', () => {
+        const expanded = button.parentElement.classList.toggle('active');
+        button.setAttribute('aria-expanded', expanded);
+    });
+});
 
         // Dark mode toggle functionality with View Transitions
         const themeToggle = document.getElementById('theme-toggle');
